@@ -43,16 +43,16 @@ VoteCerto é uma plataforma de votação online de código aberto, construída c
 
 ## Pré-requisitos
 
-- Node.js 18.x ou superior
+- Node.js 20.19+ (série 20), 22.12+ (série 22) ou 24+ (requisito do Prisma 7)
 - MariaDB 10.x ou MySQL 8.x
-- npm ou yarn
+- npm
 
 ## Instalação
 
 1. **Clone o repositório**
 
 ```bash
-git clone https://github.com/seu-usuario/votecerto.git
+git clone https://github.com/arthur-oliveira-oficial/votecerto.git
 cd votecerto
 ```
 
@@ -103,8 +103,6 @@ O servidor estará disponível em `http://localhost:3000`.
 | `npm run db:studio` | Abre o Prisma Studio |
 | `npm run db:generate` | Gera o cliente Prisma |
 | `npm run criar-usuario-admin` | Cria um usuário administrador |
-| `npm run criar-usuario-gestor` | Cria um usuário gestor |
-| `npm run criar-usuario-participante` | Cria um usuário participante |
 
 ## Estrutura do Projeto
 
@@ -186,31 +184,7 @@ O projeto utiliza os seguintes modelos no banco de dados:
 
 ## Licença
 
-Este projeto está licenciado sob a Licença MIT - consulte o arquivo [LICENSE](LICENSE) para detalhes.
-
-```
-MIT License
-
-Copyright (c) 2026 VoteCerto
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+Este projeto está licenciado sob a [Licença MIT](LICENSE).
 
 ## Contribuição
 
